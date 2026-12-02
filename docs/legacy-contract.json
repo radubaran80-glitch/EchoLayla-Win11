@@ -1,0 +1,434 @@
+{
+  "schema": 1,
+  "method": "Static PE extraction; not runtime or REA evidence",
+  "binaries": [
+    {
+      "name": "echo3g.sys",
+      "sha256": "7c2fce62477cf65f8642821a0c77f250214df5dd1eeda852edf54044e910aed8",
+      "bytes": 223528
+    },
+    {
+      "name": "Console4.exe",
+      "sha256": "12d486a4ebcbf0b5d7a508bc58bbc5ec8255a2647daa5c69667acedf4e7776e5",
+      "bytes": 2015232
+    },
+    {
+      "name": "ASIOEchoPCI.dll",
+      "sha256": "268fbf2863ea9455e56f05deee1974c49e1a5f2bee5dacfeaef53cb4a8e59552",
+      "bytes": 167424
+    }
+  ],
+  "interface_guid": "9781a3c4-ffb1-45ac-b47c-965ca3482c90",
+  "ioctl_table": [
+    {
+      "slot": 0,
+      "table_va": "0x3bc80",
+      "file_offset": 173696,
+      "ioctl": "0x1d2000",
+      "handler_va": "0x11b6c",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": 4
+    },
+    {
+      "slot": 1,
+      "table_va": "0x3bca0",
+      "file_offset": 173728,
+      "ioctl": "0x1d2004",
+      "handler_va": "0x116b8",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": null
+    },
+    {
+      "slot": 2,
+      "table_va": "0x3bcc0",
+      "file_offset": 173760,
+      "ioctl": "0x1d2008",
+      "handler_va": "0x11774",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": 4
+    },
+    {
+      "slot": 3,
+      "table_va": "0x3bce0",
+      "file_offset": 173792,
+      "ioctl": "0x1d200c",
+      "handler_va": "0x11834",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": 0
+    },
+    {
+      "slot": 4,
+      "table_va": "0x3bd00",
+      "file_offset": 173824,
+      "ioctl": "0x1d2010",
+      "handler_va": "0x11978",
+      "flags": 1,
+      "input_bytes": null,
+      "output_bytes": null
+    },
+    {
+      "slot": 5,
+      "table_va": "0x3bd20",
+      "file_offset": 173856,
+      "ioctl": "0x1d2014",
+      "handler_va": "0x118b8",
+      "flags": 1,
+      "input_bytes": null,
+      "output_bytes": 1052
+    },
+    {
+      "slot": 6,
+      "table_va": "0x3bd40",
+      "file_offset": 173888,
+      "ioctl": "0x1d2018",
+      "handler_va": "0x11a48",
+      "flags": 1,
+      "input_bytes": null,
+      "output_bytes": null
+    },
+    {
+      "slot": 8,
+      "table_va": "0x3bd80",
+      "file_offset": 173952,
+      "ioctl": "0x1d2020",
+      "handler_va": "0x12300",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": null
+    },
+    {
+      "slot": 10,
+      "table_va": "0x3bdc0",
+      "file_offset": 174016,
+      "ioctl": "0x1d2028",
+      "handler_va": "0x123c8",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": 1
+    },
+    {
+      "slot": 11,
+      "table_va": "0x3bde0",
+      "file_offset": 174048,
+      "ioctl": "0x1d202c",
+      "handler_va": "0x123e8",
+      "flags": 1,
+      "input_bytes": 1,
+      "output_bytes": 0
+    },
+    {
+      "slot": 12,
+      "table_va": "0x3be00",
+      "file_offset": 174080,
+      "ioctl": "0x1d2030",
+      "handler_va": "0x12454",
+      "flags": 1,
+      "input_bytes": null,
+      "output_bytes": 0
+    },
+    {
+      "slot": 13,
+      "table_va": "0x3be20",
+      "file_offset": 174112,
+      "ioctl": "0x1d2034",
+      "handler_va": "0x11b7c",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": 4
+    },
+    {
+      "slot": 16,
+      "table_va": "0x3be80",
+      "file_offset": 174208,
+      "ioctl": "0x1d2400",
+      "handler_va": "0x11b90",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": 4
+    },
+    {
+      "slot": 17,
+      "table_va": "0x3bea0",
+      "file_offset": 174240,
+      "ioctl": "0x1d2404",
+      "handler_va": "0x11c9c",
+      "flags": 1,
+      "input_bytes": null,
+      "output_bytes": 0
+    },
+    {
+      "slot": 18,
+      "table_va": "0x3bec0",
+      "file_offset": 174272,
+      "ioctl": "0x1d2408",
+      "handler_va": "0x11e7c",
+      "flags": 1,
+      "input_bytes": 16,
+      "output_bytes": null
+    },
+    {
+      "slot": 19,
+      "table_va": "0x3bee0",
+      "file_offset": 174304,
+      "ioctl": "0x1d240c",
+      "handler_va": "0x1204c",
+      "flags": 1,
+      "input_bytes": null,
+      "output_bytes": 4
+    },
+    {
+      "slot": 20,
+      "table_va": "0x3bf00",
+      "file_offset": 174336,
+      "ioctl": "0x1d2410",
+      "handler_va": "0x11f64",
+      "flags": 1,
+      "input_bytes": 12,
+      "output_bytes": null
+    },
+    {
+      "slot": 21,
+      "table_va": "0x3bf20",
+      "file_offset": 174368,
+      "ioctl": "0x1d2414",
+      "handler_va": "0x1218c",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": 4
+    },
+    {
+      "slot": 22,
+      "table_va": "0x3bf40",
+      "file_offset": 174400,
+      "ioctl": "0x1d2418",
+      "handler_va": "0x12208",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": 4
+    },
+    {
+      "slot": 23,
+      "table_va": "0x3bf60",
+      "file_offset": 174432,
+      "ioctl": "0x1d241c",
+      "handler_va": "0x11dfc",
+      "flags": 1,
+      "input_bytes": 16,
+      "output_bytes": 4
+    },
+    {
+      "slot": 24,
+      "table_va": "0x3bf80",
+      "file_offset": 174464,
+      "ioctl": "0x1d2420",
+      "handler_va": "0x12128",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": 4
+    },
+    {
+      "slot": 25,
+      "table_va": "0x3bfa0",
+      "file_offset": 174496,
+      "ioctl": "0x1d2424",
+      "handler_va": "0x1214c",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": 4
+    },
+    {
+      "slot": 26,
+      "table_va": "0x3bfc0",
+      "file_offset": 174528,
+      "ioctl": "0x1d2428",
+      "handler_va": "0x11cfc",
+      "flags": 1,
+      "input_bytes": 8,
+      "output_bytes": 4
+    },
+    {
+      "slot": 27,
+      "table_va": "0x3bfe0",
+      "file_offset": 174560,
+      "ioctl": "0x1d242c",
+      "handler_va": "0x12368",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": 4
+    },
+    {
+      "slot": 28,
+      "table_va": "0x3c000",
+      "file_offset": 174592,
+      "ioctl": "0x1d2430",
+      "handler_va": "0x1238c",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": 0
+    },
+    {
+      "slot": 29,
+      "table_va": "0x3c020",
+      "file_offset": 174624,
+      "ioctl": "0x1d2434",
+      "handler_va": "0x12284",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": 4
+    },
+    {
+      "slot": 30,
+      "table_va": "0x3c040",
+      "file_offset": 174656,
+      "ioctl": "0x1d2438",
+      "handler_va": "0x1258c",
+      "flags": 1,
+      "input_bytes": null,
+      "output_bytes": 4
+    },
+    {
+      "slot": 31,
+      "table_va": "0x3c060",
+      "file_offset": 174688,
+      "ioctl": "0x1d243c",
+      "handler_va": "0x1262c",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": 24
+    },
+    {
+      "slot": 32,
+      "table_va": "0x3c080",
+      "file_offset": 174720,
+      "ioctl": "0x1d2800",
+      "handler_va": "0x0",
+      "flags": 0,
+      "input_bytes": 0,
+      "output_bytes": 0
+    },
+    {
+      "slot": 33,
+      "table_va": "0x3c0a0",
+      "file_offset": 174752,
+      "ioctl": "0x1d2804",
+      "handler_va": "0x0",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": 0
+    },
+    {
+      "slot": 34,
+      "table_va": "0x3c0c0",
+      "file_offset": 174784,
+      "ioctl": "0x1d2808",
+      "handler_va": "0x0",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": 0
+    },
+    {
+      "slot": 35,
+      "table_va": "0x3c0e0",
+      "file_offset": 174816,
+      "ioctl": "0x1d280c",
+      "handler_va": "0x0",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": 8
+    },
+    {
+      "slot": 36,
+      "table_va": "0x3c100",
+      "file_offset": 174848,
+      "ioctl": "0x1d2810",
+      "handler_va": "0x0",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": null
+    },
+    {
+      "slot": 37,
+      "table_va": "0x3c120",
+      "file_offset": 174880,
+      "ioctl": "0x1d2814",
+      "handler_va": "0x0",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": 8
+    },
+    {
+      "slot": 38,
+      "table_va": "0x3c140",
+      "file_offset": 174912,
+      "ioctl": "0x1d2818",
+      "handler_va": "0x0",
+      "flags": 1,
+      "input_bytes": 0,
+      "output_bytes": 1032
+    },
+    {
+      "slot": 47,
+      "table_va": "0x3c260",
+      "file_offset": 175200,
+      "ioctl": "0x1d283c",
+      "handler_va": "0x1262c",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": 0
+    },
+    {
+      "slot": 48,
+      "table_va": "0x3c280",
+      "file_offset": 175232,
+      "ioctl": "0x1d2c00",
+      "handler_va": "0x12484",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": 8
+    },
+    {
+      "slot": 49,
+      "table_va": "0x3c2a0",
+      "file_offset": 175264,
+      "ioctl": "0x1d2c04",
+      "handler_va": "0x124e8",
+      "flags": 0,
+      "input_bytes": null,
+      "output_bytes": null
+    },
+    {
+      "slot": 50,
+      "table_va": "0x3c2c0",
+      "file_offset": 175296,
+      "ioctl": "0x1d2c08",
+      "handler_va": "0x12500",
+      "flags": 0,
+      "input_bytes": null,
+      "output_bytes": null
+    },
+    {
+      "slot": 52,
+      "table_va": "0x3c300",
+      "file_offset": 175360,
+      "ioctl": "0x1d2c10",
+      "handler_va": "0x12638",
+      "flags": 1,
+      "input_bytes": null,
+      "output_bytes": 4
+    },
+    {
+      "slot": 53,
+      "table_va": "0x3c320",
+      "file_offset": 175392,
+      "ioctl": "0x1d2c14",
+      "handler_va": "0x1264c",
+      "flags": 1,
+      "input_bytes": 4,
+      "output_bytes": null
+    }
+  ]
+}

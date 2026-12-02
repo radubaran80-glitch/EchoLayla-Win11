@@ -1,0 +1,20 @@
+[
+  {
+    "id": "microsoft.windows.wdk.x64",
+    "version": "10.0.26100.6584",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.wdk.x64/10.0.26100.6584/microsoft.windows.wdk.x64.10.0.26100.6584.nupkg",
+    "sha256": "C393D03DFB640B5C92F546B32F6770EF68CD3AAF691956E7D66D8E2C28A1B55E"
+  },
+  {
+    "id": "microsoft.windows.sdk.cpp",
+    "version": "10.0.26100.6584",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.26100.6584/microsoft.windows.sdk.cpp.10.0.26100.6584.nupkg",
+    "sha256": "5D31B38205BDD9AC761B4CB39FBBC6B7209B01C11194324AFC674D7D119483A0"
+  },
+  {
+    "id": "microsoft.windows.sdk.cpp.x64",
+    "version": "10.0.26100.6584",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp.x64/10.0.26100.6584/microsoft.windows.sdk.cpp.x64.10.0.26100.6584.nupkg",
+    "sha256": "C29CE7A4641CB37EE32EBB8078CC65CFBABC7025076BCFBA869039204B1E960D"
+  }
+]

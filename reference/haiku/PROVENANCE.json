@@ -1,0 +1,407 @@
+{
+  "repository": "https://github.com/haiku/haiku",
+  "commit": "c74fbe2f662010fd3731f14d8fcd306ba0ffe78c",
+  "acquired_utc": "2026-12-02T18:38:03.5579936Z",
+  "purpose": "Unmodified 3G hardware-core reference; not a Windows driver or installable package.",
+  "selection": "3g/Jamfile generic sources, required local includes, BeOS abstraction reference, LGPL license and firmware arrays.",
+  "license_note": "Generic library files have LGPL-2.1-or-later notices. Firmware headers contain separate GPL-project distribution wording; preserve all notices.",
+  "files": [
+    {
+      "path": "3g/Jamfile",
+      "bytes": 1781,
+      "git_blob_sha1": "b28c87cf4da4583ffb0d87a4e798d67e78a48fd6",
+      "sha256": "3c073144b65a6b4a284176ac554b3c97a4e020fba2691dbdca215bb7514c1858",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/3g/Jamfile",
+      "unmodified": true
+    },
+    {
+      "path": "generic/ASIC/3G_ASIC.c",
+      "bytes": 414982,
+      "git_blob_sha1": "2d4cc08484364dedabf47501a9e9ccc10a0f17b8",
+      "sha256": "b14911978dc2238edfbaea0a1423d8412f67a7f597295560096595c325fc1c14",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/ASIC/3G_ASIC.c",
+      "unmodified": true
+    },
+    {
+      "path": "generic/C3g.cpp",
+      "bytes": 12649,
+      "git_blob_sha1": "cef64d62ccaf003c70f750ecbed21f539561183c",
+      "sha256": "cc157b6996255acc1b85959beb470c5895b25485f6e7dd0d4a3febed556c5148",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/C3g.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/C3g.h",
+      "bytes": 3288,
+      "git_blob_sha1": "da5c60597b379e504b2c4266d7e5957533457157",
+      "sha256": "3dad017f8df29ccb201436751c85a04276af1a68661f5ed2ed200e638ef1a6af",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/C3g.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/C3gDco.cpp",
+      "bytes": 21128,
+      "git_blob_sha1": "eb29b5de62c5c9c2e1f047829cab6f6eb24a9574",
+      "sha256": "8e8502cf76c29120eb4c2ef7baaf6ea29109fb6d66c6e9b96924f2a2c941346f",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/C3gDco.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/C3gDco.h",
+      "bytes": 5853,
+      "git_blob_sha1": "f86ddccbe6b31c05bb78e4e44c84301e9e576d5b",
+      "sha256": "9c636ecec83f58a2e82e1526d6b9ae8e36effb4a92c5077088902fd2b4a07477",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/C3gDco.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CChannelMask.cpp",
+      "bytes": 14751,
+      "git_blob_sha1": "e406a7e8702bcf801274dbecb6c9c2860f4b7d78",
+      "sha256": "251ef0b4413e19cc41a801d0da2ba0ffaf2e5c581f317a5211ed4ebd0775c220",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CChannelMask.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CChannelMask.h",
+      "bytes": 6560,
+      "git_blob_sha1": "1aa9f78234998329d43a1fcccffdc74004cf34f1",
+      "sha256": "e03520520ca23bc5b24ea0674c5840453b755c3867e278ed53e02aae60418180",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CChannelMask.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CDaffyDuck.cpp",
+      "bytes": 19526,
+      "git_blob_sha1": "ec4f1b461041595bc4f92a57250c20e0abf39036",
+      "sha256": "7e6db4411bf01cb1e4cd3cd8add7725c4cf9821870b3ebc999e7fc7d6b355cff",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CDaffyDuck.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CDaffyDuck.h",
+      "bytes": 7722,
+      "git_blob_sha1": "6ed0daedf6409c263478068be89b2b1de47cba65",
+      "sha256": "71b73fca22a4e20e42ecd1f4ee364c07b443e6a8e19c7d611b894138b9f3c716",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CDaffyDuck.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CDspCommObject.cpp",
+      "bytes": 54634,
+      "git_blob_sha1": "908e0b49a78031ddd9a02c3277e23fce11125380",
+      "sha256": "f713afbfb054d0358950c6456043daf7978892f6b2b43fd09f62f4f08a046e26",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CDspCommObject.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CDspCommObject.h",
+      "bytes": 36873,
+      "git_blob_sha1": "e3824e4a77b7df4bf8f4d58bf32937500470c58f",
+      "sha256": "857ddb9ac13fe22ffa2c04f6f93709d862ce825f24663378980ff371700db427",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CDspCommObject.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CDspCommObjectVmixer.cpp",
+      "bytes": 7084,
+      "git_blob_sha1": "b12c5095e781fd74ea4a821c49ccf9f228476f01",
+      "sha256": "d52dbe17cbdf9127edd38fba036e5a5feea2ce0b27d872c3b3ad2c05009599c6",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CDspCommObjectVmixer.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CDspCommObjectVmixer.h",
+      "bytes": 2165,
+      "git_blob_sha1": "cbc6e7e67b5d827aa36f4b3b893aabff447d5772",
+      "sha256": "6febf24603ee4448877859d2c6c5dba8c994d15793a1e39fe0fa53766e25c443",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CDspCommObjectVmixer.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGals_info.cpp",
+      "bytes": 7286,
+      "git_blob_sha1": "5dd098d567e05da74ec64dbbb5102d79d76b4957",
+      "sha256": "f9eeedd6fe5da07e6050aa38bf07abf4baa42a10b467261a147b19eb050a6412",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGals_info.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGals_midi.cpp",
+      "bytes": 3963,
+      "git_blob_sha1": "7129d07f6faa28b07c30e0722fcc5f2b40f1dacd",
+      "sha256": "162d075eae9540ce7640850566b93e65fcabe2921c11c86c2332f92812c54d26",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGals_midi.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGals_mixer.cpp",
+      "bytes": 50689,
+      "git_blob_sha1": "390582d2711db2b05530ac93798571d34be8e326",
+      "sha256": "be871469118ae8623b9742ed0272138caba0233a7813f4301ff3460d1d490cbd",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGals_mixer.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGals_mixer.h",
+      "bytes": 1939,
+      "git_blob_sha1": "d6e41417f11017f2b3d570e551bab9a02b8e4fca",
+      "sha256": "2f77015e7535e6ac58b169e92d64f66a0a415d272fb8a91a09f92915a1b937b2",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGals_mixer.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGals_power.cpp",
+      "bytes": 2273,
+      "git_blob_sha1": "ffc843e52be3f6cb31eb05a011c7a1ee19c3a53c",
+      "sha256": "9b60eade174cf908136d33d214b8fac7eefd8f80b70d8a7f240e9ddae555c9c5",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGals_power.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGals_transport.cpp",
+      "bytes": 29692,
+      "git_blob_sha1": "6888e55900bd9d8803166e9d8c3cb156442583f6",
+      "sha256": "6260ff8e695929e70bfc93683f627894f1022f7867e70aaed57dcc67163cc302",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGals_transport.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGals.cpp",
+      "bytes": 9672,
+      "git_blob_sha1": "18a80f2984160213ec53c28c14ca0d00aa28aef0",
+      "sha256": "b5c7a855b5911fdf3de9054a45f7f704173a0f7a6325568255c876d1b94cbdfe",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGals.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGals.h",
+      "bytes": 21331,
+      "git_blob_sha1": "d3d8a13c9c50718757b1d7e0e285073dcdadf7d1",
+      "sha256": "5ff304ab1c45d0be6c24800cd2a1878f119f3c7ce5089a48f86c63d113ed4afc",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGals.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGalsMTC.cpp",
+      "bytes": 5984,
+      "git_blob_sha1": "b768caa487f434be12b482d43fe2a908174f05d2",
+      "sha256": "28203132c988ba886a7bd1a0cd20a99aa3adab0d9d11bcee3c9c797d88e37ba5",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGalsMTC.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGalsMTC.h",
+      "bytes": 2140,
+      "git_blob_sha1": "74ea0c2c69c81658108a49014c91c5dd24e8dd59",
+      "sha256": "ca79f9e154ba04517a8469cd4677b753bfdd8f3d9bd2ad8f0f1143f80ef151e2",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGalsMTC.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGalsVmixer.cpp",
+      "bytes": 4519,
+      "git_blob_sha1": "a91a33a2e6d1036f9f504ee2cce156ef5ed5a9d4",
+      "sha256": "21d02b73c67e85990f60f716cc3403de334e767b69c00157b96c632199feb5c0",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGalsVmixer.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CEchoGalsVmixer.h",
+      "bytes": 2051,
+      "git_blob_sha1": "2b930178d6f64fd1bd7c565713e815dafdea1e89",
+      "sha256": "8e44d3642b78d60820ecc81271403158b8c95daa64384e85047a19125fb23989",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CEchoGalsVmixer.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CLineLevel.cpp",
+      "bytes": 8488,
+      "git_blob_sha1": "396f579bc63bd65b4e7808f6fe0ef9e2a204ee4b",
+      "sha256": "dec91be690915350dcf7b68ff2691a053986d43784e0b236c613808856ec12ad",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CLineLevel.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CLineLevel.h",
+      "bytes": 3900,
+      "git_blob_sha1": "e39be403aff8ab6ed0473a39554123a37f1be37d",
+      "sha256": "eae83405693e6bbc77ddc3da204105b595f61075224bf2a0b9fc0625edff5afc",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CLineLevel.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CMidiInQ.cpp",
+      "bytes": 13879,
+      "git_blob_sha1": "604b8409dbfdef15606ebe4b0c3dbb601f723eac",
+      "sha256": "01a619f6a3523ce2b42365dff54699f7330d1201395af19a1e16a1fb0cb2f579",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CMidiInQ.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CMidiInQ.h",
+      "bytes": 3880,
+      "git_blob_sha1": "bdc8b69491921f475d2e839540283e3154b9361e",
+      "sha256": "4750f5e74cdc991a5f396dd9aadad6c6e21e02412472ddfe7d13e35bb26e2a7c",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CMidiInQ.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CMonitorCtrl.cpp",
+      "bytes": 11260,
+      "git_blob_sha1": "fc6e0d0aa84b4866ae70def495fd1a1583c5165a",
+      "sha256": "a8af7be16b203836df5dda8870ad31868edeb08e5656a7a252f7d9cdc3dd7c16",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CMonitorCtrl.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CMonitorCtrl.h",
+      "bytes": 2416,
+      "git_blob_sha1": "a5e87bc35e29b474091ebc24900f6fc9cefbb436",
+      "sha256": "62bd1ddda9a8a53b5a17703a9deaafb5d438d1ae09bec4c936621e651ca2a9ef",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CMonitorCtrl.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CMtcSync.cpp",
+      "bytes": 14043,
+      "git_blob_sha1": "9557895a47a8b7a675f076b52e5e0afa77df5f20",
+      "sha256": "a98e4a7602f1c23f6364e03bbe76fdae159ec9c267721439b70494fbacd38345",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CMtcSync.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CMtcSync.h",
+      "bytes": 3634,
+      "git_blob_sha1": "b0ab478b86c772e7a2969508ce1e74f45a2a17ee",
+      "sha256": "cb2396df517398ec608ee77132e1c00d1460408ced8e41f49bec11fcdc71b0c8",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CMtcSync.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CPipeOutCtrl.cpp",
+      "bytes": 13231,
+      "git_blob_sha1": "1f1b0d8142fe98813f665bd594a7d8848a02604d",
+      "sha256": "991f76b8f3cb5f40239fd3760f0073fc4be19c276f8fa1358ba1b7d9b3b49443",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CPipeOutCtrl.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/CPipeOutCtrl.h",
+      "bytes": 2303,
+      "git_blob_sha1": "774a33775591b519a5714e8d9d4d8c4d03039cd7",
+      "sha256": "82029008d19949f0f0730f0975efad9246955a8119d9473bd5677118102f6b58",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/CPipeOutCtrl.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/DSP/Echo3gDSP.c",
+      "bytes": 149285,
+      "git_blob_sha1": "36c416feb9ff74edcfdca5dcbd1d93ceff6feea7",
+      "sha256": "2d7158169e9bc00426c7681f79cd6ff8871715f4b94f324d06d9122064bb4e76",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/DSP/Echo3gDSP.c",
+      "unmodified": true
+    },
+    {
+      "path": "generic/DSP/LoaderDSP.c",
+      "bytes": 4147,
+      "git_blob_sha1": "7d6f4afabec06cd522fc26aaffd05f125a1aae52",
+      "sha256": "dc39cefb762d6d6176e8f878859886f9c31fb4dbbfcfe01e67ba44818210a2fa",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/DSP/LoaderDSP.c",
+      "unmodified": true
+    },
+    {
+      "path": "generic/EchoGalsXface.h",
+      "bytes": 23192,
+      "git_blob_sha1": "e490f9671cec0a88f95cbd3cdce0724411ca4d71",
+      "sha256": "8ec8a6cb8dd378cc6b820eeb907a9e962a1349429a2775098808abd56dfa655c",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/EchoGalsXface.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/family.h",
+      "bytes": 3581,
+      "git_blob_sha1": "d7bce954b07b50b5190e5eb2b76898a330b71493",
+      "sha256": "7b1d1dcc9cc089a1d916506b6fa8d5707d8488145c5b4fc5ecf46c4731cd5e82",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/family.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/license.txt",
+      "bytes": 24389,
+      "git_blob_sha1": "3b204400cf3d548f93a0f4f8e85d41d7e39ecb59",
+      "sha256": "eea173a556abac0370461e57e12aab266894ea6be3874c2be05fd87871f75449",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/license.txt",
+      "unmodified": true
+    },
+    {
+      "path": "generic/MixerXface.h",
+      "bytes": 12746,
+      "git_blob_sha1": "f739cf33b0504d824ac7c5a68e549bd6394fced5",
+      "sha256": "da92837d254aa4ba4df26d196f187710ec71ea0a81c83afe5ac6ccdb370fbca9",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/MixerXface.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/OsSupport.h",
+      "bytes": 2367,
+      "git_blob_sha1": "129eaff100a43830129540a99b5417a504d32ee1",
+      "sha256": "293a744614fd2ab3baaa4bc96e3cac9e0c6e3e60f62cbfc2074452eb681c256a",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/OsSupport.h",
+      "unmodified": true
+    },
+    {
+      "path": "generic/OsSupportBeOS.cpp",
+      "bytes": 8999,
+      "git_blob_sha1": "4a5a5fc765172eb06ee24e93994f7dbb16337531",
+      "sha256": "978aa36c3a887ddf7cd77a583a0ff7ddd32c4c717f8f17a3e509f656d8eb6b86",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/OsSupportBeOS.cpp",
+      "unmodified": true
+    },
+    {
+      "path": "generic/OsSupportBeOS.h",
+      "bytes": 7499,
+      "git_blob_sha1": "1367c3c90e2dfed656f4d7bb906db632d94c3a1b",
+      "sha256": "6cb038a64e4e0776f58058513da380158021d11f866c26ed3ada44457aa7b4db",
+      "source_url": "https://raw.githubusercontent.com/haiku/haiku/c74fbe2f662010fd3731f14d8fcd306ba0ffe78c/src/add-ons/kernel/drivers/audio/echo/generic/OsSupportBeOS.h",
+      "unmodified": true
+    }
+  ],
+  "unresolved_includes": [
+    {
+      "from": "generic/OsSupport.h",
+      "include": "OsSupportMac.h",
+      "note": "Conditional/system/OS wrapper dependency; not present in the selected upstream generic subtree."
+    },
+    {
+      "from": "generic/OsSupport.h",
+      "include": "OsSupportOsX.h",
+      "note": "Conditional/system/OS wrapper dependency; not present in the selected upstream generic subtree."
+    },
+    {
+      "from": "generic/OsSupport.h",
+      "include": "OsSupportWDM.h",
+      "note": "Conditional/system/OS wrapper dependency; not present in the selected upstream generic subtree."
+    },
+    {
+      "from": "generic/OsSupportBeOS.cpp",
+      "include": "util.h",
+      "note": "Conditional/system/OS wrapper dependency; not present in the selected upstream generic subtree."
+    },
+    {
+      "from": "generic/OsSupportBeOS.h",
+      "include": "debug.h",
+      "note": "Conditional/system/OS wrapper dependency; not present in the selected upstream generic subtree."
+    },
+    {
+      "from": "generic/OsSupportBeOS.h",
+      "include": "queue.h",
+      "note": "Conditional/system/OS wrapper dependency; not present in the selected upstream generic subtree."
+    },
+    {
+      "from": "generic/OsSupportBeOS.h",
+      "include": "util/kernel_cpp.h",
+      "note": "Conditional/system/OS wrapper dependency; not present in the selected upstream generic subtree."
+    }
+  ]
+}

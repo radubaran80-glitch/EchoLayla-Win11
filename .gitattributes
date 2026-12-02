@@ -1,0 +1,3 @@
+# Preserve exact bytes for pinned upstream hashes and source/build correspondence.
+* -text
+*.png binary

@@ -1,0 +1,117 @@
+; SPDX-License-Identifier: GPL-2.0-or-later
+; Experimental driver. No Echo vendor binaries are distributed by this package.
+[Version]
+Signature = "$Windows NT$"
+Class = MEDIA
+ClassGuid = {4d36e96c-e325-11ce-bfc1-08002be10318}
+Provider = %Provider%
+DriverVer = 12/02/2026,0.1.0.0
+CatalogFile = EchoLayla.cat
+PnpLockdown = 1
+
+[Manufacturer]
+%Provider% = EchoLayla,NTamd64.10.0...22000
+
+[EchoLayla.NTamd64.10.0...22000]
+%DeviceDescription% = EchoInstall,PCI\VEN_1057&DEV_3410&SUBSYS_0100ECC0
+
+[SourceDisksNames]
+1 = %DiskName%
+
+[SourceDisksFiles]
+EchoLayla.sys = 1
+
+[DestinationDirs]
+DriverCopy = 13
+
+[DriverCopy]
+EchoLayla.sys
+
+[EchoInstall.NT]
+Include = ks.inf,wdmaudio.inf
+Needs = KS.Registration,WDMAUDIO.Registration
+CopyFiles = DriverCopy
+AddReg = AudioRegistration
+
+[AudioRegistration]
+HKR,,AssociatedFilters,,"wdmaud"
+HKR,,Driver,,"EchoLayla.sys"
+HKR,Drivers,SubClasses,,"wave,mixer"
+HKR,Drivers\wave\wdmaud.drv,Driver,,"wdmaud.drv"
+HKR,Drivers\mixer\wdmaud.drv,Driver,,"wdmaud.drv"
+HKR,Drivers\wave\wdmaud.drv,Description,,%DeviceDescription%
+HKR,Drivers\mixer\wdmaud.drv,Description,,%DeviceDescription%
+
+[EchoInstall.NT.Services]
+AddService = EchoLaylaW11,0x00000002,EchoService
+
+[EchoService]
+DisplayName = %ServiceDescription%
+ServiceType = 1
+StartType = 3
+ErrorControl = 1
+ServiceBinary = %13%\EchoLayla.sys
+
+; Reference names match src/driver/Driver.cpp exactly.
+[EchoInstall.NT.Interfaces]
+AddInterface = %KSCATEGORY_AUDIO%,WaveRender,WaveRenderInterface
+AddInterface = %KSCATEGORY_RENDER%,WaveRender,WaveRenderInterface
+AddInterface = %KSCATEGORY_REALTIME%,WaveRender,WaveRenderInterface
+AddInterface = %KSCATEGORY_AUDIO%,TopologyRender,TopologyRenderInterface
+AddInterface = %KSCATEGORY_TOPOLOGY%,TopologyRender,TopologyRenderInterface
+AddInterface = %KSCATEGORY_AUDIO%,WaveCapture,WaveCaptureInterface
+AddInterface = %KSCATEGORY_CAPTURE%,WaveCapture,WaveCaptureInterface
+AddInterface = %KSCATEGORY_REALTIME%,WaveCapture,WaveCaptureInterface
+AddInterface = %KSCATEGORY_AUDIO%,TopologyCapture,TopologyCaptureInterface
+AddInterface = %KSCATEGORY_TOPOLOGY%,TopologyCapture,TopologyCaptureInterface
+AddInterface = %GUID_ECHO_LEGACY_CONTROL%,EchoLegacy,LegacyInterface
+
+[WaveRenderInterface]
+AddReg = WaveRenderRegistry
+[WaveRenderRegistry]
+HKR,,CLSID,,%ProxyCLSID%
+HKR,,FriendlyName,,%RenderName%
+
+[WaveCaptureInterface]
+AddReg = WaveCaptureRegistry
+[WaveCaptureRegistry]
+HKR,,CLSID,,%ProxyCLSID%
+HKR,,FriendlyName,,%CaptureName%
+
+[TopologyRenderInterface]
+AddReg = TopologyRenderRegistry
+[TopologyRenderRegistry]
+HKR,,CLSID,,%ProxyCLSID%
+HKR,,FriendlyName,,%RenderName%
+HKR,EP\0,%PKEY_AudioEndpoint_Association%,,%KSNODETYPE_ANY%
+; Polling WaveRT: event-notification mode is deliberately not advertised.
+
+[TopologyCaptureInterface]
+AddReg = TopologyCaptureRegistry
+[TopologyCaptureRegistry]
+HKR,,CLSID,,%ProxyCLSID%
+HKR,,FriendlyName,,%CaptureName%
+HKR,EP\0,%PKEY_AudioEndpoint_Association%,,%KSNODETYPE_ANY%
+
+[LegacyInterface]
+AddReg = LegacyRegistry
+[LegacyRegistry]
+HKR,,FriendlyName,,%ConsoleName%
+
+[Strings]
+Provider = "EchoLayla Community"
+DeviceDescription = "Echo Layla 3G - Windows 11 Experimental"
+ServiceDescription = "Echo Layla 3G experimental WaveRT driver"
+DiskName = "Echo Layla 3G experimental driver package"
+RenderName = "Layla 3G Analog Out 1-2"
+CaptureName = "Layla 3G Analog In 1-2"
+ConsoleName = "Layla 3G Echo Console compatibility interface"
+ProxyCLSID = "{17CCA71B-ECD7-11D0-B908-00A0C9223196}"
+KSCATEGORY_AUDIO = "{6994AD04-93EF-11D0-A3CC-00A0C9223196}"
+KSCATEGORY_RENDER = "{65E8773E-8F56-11D0-A3B9-00A0C9223196}"
+KSCATEGORY_CAPTURE = "{65E8773D-8F56-11D0-A3B9-00A0C9223196}"
+KSCATEGORY_TOPOLOGY = "{DDA54A40-1E4C-11D1-A050-405705C10000}"
+KSCATEGORY_REALTIME = "{EB115FFC-10C8-4964-831D-6DCB02E6F23F}"
+GUID_ECHO_LEGACY_CONTROL = "{9781A3C4-FFB1-45AC-B47C-965CA3482C90}"
+PKEY_AudioEndpoint_Association = "{1DA5D803-D492-4EDD-8C23-E0C0FFEE7F0E},2"
+KSNODETYPE_ANY = "{00000000-0000-0000-0000-000000000000}"
